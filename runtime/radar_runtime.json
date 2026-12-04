@@ -1,18 +1,34 @@
 {
   "meta": {
-    "gerado_em": "2026-12-03T05:31:05-05:00",
+    "gerado_em": "2026-12-04T02:13:28-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
     "ocorrencias_24h": 1,
-    "ocorrencias_7d": 37,
+    "ocorrencias_7d": 29,
     "alertas_24h": 0,
     "samir_direto_24h": 1,
     "pesquisas_24h": 0,
-    "total_base": 2981
+    "total_base": 2982
   },
   "itens": [
+    {
+      "coletado_em": "2026-12-03T13:21:12-05:00",
+      "publicado_em": "2026-12-03T13:19:00+00:00",
+      "fonte": "NOTíCIAS DA HORA",
+      "tipo_fonte": "GOOGLE_NEWS_SAMIR",
+      "titulo": "Samir Bestene pede convocação de até 30 agentes de Saúde e solicita reforço na atenção básica de Rio Branco: “Precisamos melhorar o atendimento à população” - NOTíCIAS DA HORA",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVUtjT0NlY0FEMWhrRGVuX05mNXJSQkJ3cVNDNXAtSG5PaXQ3dUktYnhXc1pVbVppaW45bkxMT1h2ZV9teFpjcWhibUMxVkVoMEVzSnNqWmdkWUliRFVtMVdHSVJsVGNfODNZdkRJRHNnVmlIcFFXUjFDdWlLV0p1b0FlZzMzVy11bVBtZ21vNzRMZ0J4VHlsVHpRUnpGQTZGQmpHSlE5dnN4ZklGMUFiNE5tYUJMcjc1aE1UdnQ5cUtqenVvLXBJQnZpYWtMaUxiUTVQYU5KNzRfWEZLYlNPc3I5M1NpdDA0dElOR0Vxa2x3TzhKUVYyT09SWTVRZXQwR1FJX1Bkb0dBc084TGZFb3N2MzZsenZwUWhaMlhR?oc=5",
+      "ator_principal": "Samir Bestene",
+      "tema": "Menção direta",
+      "tom": "INDETERMINADO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "Samir Bestene pede convocação de até 30 agentes de Saúde e solicita reforço na atenção básica de Rio Branco: “Precisamos melhorar o atendimento à população” - NOTíCIAS DA HORA",
+      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
+      "samir_direto": true,
+      "pesquisa_eleitoral": false
+    },
     {
       "coletado_em": "2026-12-02T11:22:33-05:00",
       "publicado_em": "2026-12-02T00:12:00+00:00",
@@ -313,22 +329,6 @@
       "tom": "INDETERMINADO",
       "nivel": "ACOMPANHAR",
       "resumo": "Após pedido do vereador Samir Bestene, prazo do Refis 2026 é ampliado até 21 de dezembro em Rio Branco",
-      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
-      "samir_direto": true,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-11-27T20:32:01-05:00",
-      "publicado_em": "2026-11-27T16:42:00+00:00",
-      "fonte": "NOTíCIAS DA HORA",
-      "tipo_fonte": "GOOGLE_NEWS_SAMIR",
-      "titulo": "Após pedido do vereador Samir Bestene, prazo do Refis 2026 é ampliado até 21 de dezembro em Rio Branco - NOTíCIAS DA HORA",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQWZfUEFRY2NvRUZoUEZoWFJBWS1MRnZIc0lLUDd0dndEaWhLTU0teDRoX050WjdnZ1pGWGdtV0tid1pLMFpEakoxWGxIWE5wTUhIZEMtOTE1QXcyU0lRQ2xqZXBtYjdXUDJWWTFaNzFpelVycjNhYUcwTTZ6dEFlV0w0LVp5ZkdWdGQ3bHlsVEpMQTJXWDFkU0xZNlJnZUEtUGk1SE1NYzdmX1FVN1BkenVQYTRuNDFZbW1YSXl2Skcwd0paOTUxQnVMRUQwOG5jVWkxeVpTUVY?oc=5",
-      "ator_principal": "Samir Bestene",
-      "tema": "Menção direta",
-      "tom": "INDETERMINADO",
-      "nivel": "ACOMPANHAR",
-      "resumo": "Após pedido do vereador Samir Bestene, prazo do Refis 2026 é ampliado até 21 de dezembro em Rio Branco - NOTíCIAS DA HORA",
       "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
       "samir_direto": true,
       "pesquisa_eleitoral": false
