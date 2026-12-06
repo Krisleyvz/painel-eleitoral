@@ -1,18 +1,50 @@
 {
   "meta": {
-    "gerado_em": "2026-12-05T15:54:07-05:00",
+    "gerado_em": "2026-12-05T20:56:33-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
-    "ocorrencias_24h": 45,
-    "ocorrencias_7d": 52,
+    "ocorrencias_24h": 29,
+    "ocorrencias_7d": 54,
     "alertas_24h": 3,
     "samir_direto_24h": 0,
     "pesquisas_24h": 0,
-    "total_base": 3030
+    "total_base": 3032
   },
   "itens": [
+    {
+      "coletado_em": "2026-12-05T19:14:32-05:00",
+      "publicado_em": "2026-12-05T11:23:38+00:00",
+      "fonte": "Na Hora da Notícia",
+      "tipo_fonte": "RSS_LOCAL",
+      "titulo": "Seringueiro de Ferro reúne 50 triatletas neste sábado em Senador Guiomard",
+      "url": "https://nahoradanoticia.com.br/esportes/seringueiro-de-ferro-reune-50-triatletas-neste-sabado-em-senador-guiomard/",
+      "ator_principal": "Triatletas do Seringueiro de Ferro",
+      "tema": "Esporte e Lazer",
+      "tom": "NEUTRO_INFORMATIVO",
+      "nivel": "INFORMATIVO",
+      "resumo": "A edição 2026 do triatlo Seringueiro de Ferro reúne 50 competidores neste sábado na estrada de Senador Guiomard, disputado em etapas de natação, ciclismo e corrida.",
+      "por_que_importa": "Pauta esportiva local sem impacto político, partidário ou conexão com o cenário eleitoral acreano de 2026.",
+      "samir_direto": false,
+      "pesquisa_eleitoral": false
+    },
+    {
+      "coletado_em": "2026-12-05T19:14:31-05:00",
+      "publicado_em": "2026-12-05T12:10:31+00:00",
+      "fonte": "Diário do Acre",
+      "tipo_fonte": "RSS_LOCAL",
+      "titulo": "Prefeito de Rio Branco visita sede da AMAC e reforça parceria com municípios acreanos",
+      "url": "https://diariodoacre.com.br/prefeito-de-rio-branco-visita-sede-da-amac-e-reforca-parceria-com-municipios-acreanos/?utm_source=rss&utm_medium=rss&utm_campaign=prefeito-de-rio-branco-visita-sede-da-amac-e-reforca-parceria-com-municipios-acreanos",
+      "ator_principal": "Alysson Bestene",
+      "tema": "Gestão Pública e Articulação Municipal",
+      "tom": "NEUTRO_INFORMATIVO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "O prefeito de Rio Branco, Alysson Bestene, realizou visita institucional à sede da Associação dos Municípios do Acre (AMAC), entidade da qual é vice-presidente, para acompanhar atividades e projetos.",
+      "por_que_importa": "Registra a movimentação institucional e articulação política de Alysson Bestene junto aos municípios acreanos, integrante do mesmo grupo/família política monitorada no estado.",
+      "samir_direto": false,
+      "pesquisa_eleitoral": false
+    },
     {
       "coletado_em": "2026-12-05T13:13:17-05:00",
       "publicado_em": "2026-12-05T17:55:42+00:00",
@@ -298,38 +330,6 @@
       "nivel": "ACOMPANHAR",
       "resumo": "Maioria dos deputados federais do Acre votou favoravelmente ao projeto de regulamentação das big techs aprovado pela Câmara.",
       "por_que_importa": "Expõe os votos da representação acreana em pauta sensível que mobiliza debates sobre liberdade de expressão e redes sociais.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-05T04:16:27-05:00",
-      "publicado_em": "2026-12-04T14:30:19+00:00",
-      "fonte": "Diário do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "Alan Rick garante novo auditório e equipamentos para todos os campi do Ifac",
-      "url": "https://diariodoacre.com.br/alan-rick-garante-novo-auditorio-e-equipamentos-para-todos-os-campi-do-ifac/?utm_source=rss&utm_medium=rss&utm_campaign=alan-rick-garante-novo-auditorio-e-equipamentos-para-todos-os-campi-do-ifac",
-      "ator_principal": "Alan Rick",
-      "tema": "Recursos e infraestrutura",
-      "tom": "FAVORAVEL",
-      "nivel": "IMPORTANTE",
-      "resumo": "Senador Alan Rick destina mais de R$ 7,6 milhões ao Instituto Federal do Acre para obras e novos equipamentos em vários campi.",
-      "por_que_importa": "Fortalece a imagem e entrega do senador perante a comunidade acadêmica e municípios do interior com vistas a 2026.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-05T04:16:27-05:00",
-      "publicado_em": "2026-12-04T13:10:06+00:00",
-      "fonte": "Diário do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "Zezinho Barbary garante novo pagamento de R$ 5,3 milhões à saúde municipal de Cruzeiro do Sul",
-      "url": "https://diariodoacre.com.br/zezinho-barbary-garante-novo-pagamento-de-r-53-milhoes-a-saude-municipal-de-cruzeiro-do-sul/?utm_source=rss&utm_medium=rss&utm_campaign=zezinho-barbary-garante-novo-pagamento-de-r-53-milhoes-a-saude-municipal-de-cruzeiro-do-sul",
-      "ator_principal": "Zezinho Barbary",
-      "tema": "Emendas Parlamentares e Saúde Pública",
-      "tom": "FAVORAVEL",
-      "nivel": "ACOMPANHAR",
-      "resumo": "Deputado federal Zezinho Barbary (PP) destina R$ 5,3 milhões em emendas parlamentares para a saúde municipal de Cruzeiro do Sul via FNS.",
-      "por_que_importa": "Demonstra movimentação de base e entrega de recursos por parlamentar do Progressistas no segundo maior colégio eleitoral do Acre.",
       "samir_direto": false,
       "pesquisa_eleitoral": false
     }
