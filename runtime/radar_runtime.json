@@ -1,18 +1,34 @@
 {
   "meta": {
-    "gerado_em": "2026-12-07T16:27:44-05:00",
+    "gerado_em": "2026-12-08T02:11:34-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
-    "ocorrencias_24h": 12,
-    "ocorrencias_7d": 94,
-    "alertas_24h": 2,
-    "samir_direto_24h": 0,
-    "pesquisas_24h": 1,
-    "total_base": 3074
+    "ocorrencias_24h": 1,
+    "ocorrencias_7d": 95,
+    "alertas_24h": 0,
+    "samir_direto_24h": 1,
+    "pesquisas_24h": 0,
+    "total_base": 3075
   },
   "itens": [
+    {
+      "coletado_em": "2026-12-07T23:35:20-05:00",
+      "publicado_em": "2026-12-08T00:10:33+00:00",
+      "fonte": "Notícias da Hora",
+      "tipo_fonte": "RSS_LOCAL",
+      "titulo": "Samir Bestene apoia projeto de capoeira que atende mais de 100 crianças em Rio Branco",
+      "url": "https://noticiasdahora.com.br/politica/samir-bestene-apoia-projeto-de-capoeira-que-atende-mais-de-100-criancas-em-rio-branco/",
+      "ator_principal": "Samir Bestene",
+      "tema": "Menção direta",
+      "tom": "INDETERMINADO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "Samir Bestene apoia projeto de capoeira que atende mais de 100 crianças em Rio Branco",
+      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
+      "samir_direto": true,
+      "pesquisa_eleitoral": false
+    },
     {
       "coletado_em": "2026-12-06T17:58:28-05:00",
       "publicado_em": "2026-12-06T22:50:36+00:00",
@@ -314,22 +330,6 @@
       "nivel": "INFORMATIVO",
       "resumo": "Juiz Alesson Braz vence eleição para presidir a Associação dos Magistrados do Acre (Asmac) com 70,1% dos votos.",
       "por_que_importa": "Mudança no comando da associação de magistrados locais; impacto restrito à dinâmica interna do Judiciário estadual.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-06T02:49:39-05:00",
-      "publicado_em": "2026-12-05T18:20:00+00:00",
-      "fonte": "Diário do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "Vereador Nenem Almeida recebe Título Honorífico Campos Pereira por trabalho no esporte",
-      "url": "https://diariodoacre.com.br/vereador-nenem-almeida-recebe-titulo-honorifico-campos-pereira-por-trabalho-no-esporte/?utm_source=rss&utm_medium=rss&utm_campaign=vereador-nenem-almeida-recebe-titulo-honorifico-campos-pereira-por-trabalho-no-esporte",
-      "ator_principal": "Nenem Almeida",
-      "tema": "Homenagem legislativa municipal",
-      "tom": "FAVORAVEL",
-      "nivel": "INFORMATIVO",
-      "resumo": "O vereador Nenem Almeida foi condecorado com o Título Honorífico Campos Pereira por sua atuação e trajetória de incentivo ao esporte, em proposta apresentada pelo vereador Leôncio Castro.",
-      "por_que_importa": "Trata-se de ato protocolar na Câmara Municipal de Rio Branco focado em pauta setorial de esportes, sem impacto direto no cenário eleitoral de 2026 ou sobre Samir Bestene.",
       "samir_direto": false,
       "pesquisa_eleitoral": false
     }
