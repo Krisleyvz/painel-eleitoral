@@ -1,18 +1,50 @@
 {
   "meta": {
-    "gerado_em": "2026-12-10T19:02:16-05:00",
+    "gerado_em": "2026-12-11T09:41:02-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
-    "ocorrencias_24h": 48,
-    "ocorrencias_7d": 171,
-    "alertas_24h": 17,
-    "samir_direto_24h": 3,
+    "ocorrencias_24h": 32,
+    "ocorrencias_7d": 170,
+    "alertas_24h": 11,
+    "samir_direto_24h": 2,
     "pesquisas_24h": 0,
-    "total_base": 3153
+    "total_base": 3155
   },
   "itens": [
+    {
+      "coletado_em": "2026-12-11T05:28:39-05:00",
+      "publicado_em": "2026-12-11T06:53:23+00:00",
+      "fonte": "O Alto Acre",
+      "tipo_fonte": "RSS_LOCAL",
+      "titulo": "Degmar Kinpara, Gabriela Câmara, João Marcus ou James do Lacen se preparam pra assumir na Câmara Municipal",
+      "url": "https://oaltoacre.com/degmar-kinpara-gabriela-camara-joao-marcus-ou-james-do-lacen-se-preparam-pra-assumir-na-camara-municipal/",
+      "ator_principal": "Samir Bestene",
+      "tema": "Menção direta",
+      "tom": "INDETERMINADO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "Degmar Kinpara, Gabriela Câmara, João Marcus ou James do Lacen se preparam pra assumir na Câmara Municipal",
+      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
+      "samir_direto": true,
+      "pesquisa_eleitoral": false
+    },
+    {
+      "coletado_em": "2026-12-11T05:28:38-05:00",
+      "publicado_em": "2026-12-10T23:00:05+00:00",
+      "fonte": "Portal Acre",
+      "tipo_fonte": "RSS_LOCAL",
+      "titulo": "Samir Bestene fala do sentimento de deixar a Câmara para assumir mandato de deputado estadual",
+      "url": "https://portalacre.com.br/2026/12/samir-bestene-fala-do-sentimento-de-deixar-a-camara-para-assumir-mandato-de-deputado-estadual/",
+      "ator_principal": "Samir Bestene",
+      "tema": "Menção direta",
+      "tom": "INDETERMINADO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "Samir Bestene fala do sentimento de deixar a Câmara para assumir mandato de deputado estadual",
+      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
+      "samir_direto": true,
+      "pesquisa_eleitoral": false
+    },
     {
       "coletado_em": "2026-12-10T15:20:01-05:00",
       "publicado_em": "2026-12-10T18:05:29+00:00",
@@ -298,38 +330,6 @@
       "nivel": "IMPORTANTE",
       "resumo": "De acordo com A Gazeta do Acre, a governadora Mailza Assis afirmou que a reforma do secretariado está praticamente concluída, terá poucas mudanças e priorizará entrega de resultados.",
       "por_que_importa": "A composição do secretariado define a distribuição de espaços no governo estadual e reflete os equilíbrios de poder da base governista para os próximos anos.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-10T15:19:55-05:00",
-      "publicado_em": "2026-12-10T19:15:36+00:00",
-      "fonte": "A Gazeta do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "“Da minha parte, não teve nada”, diz Nicolau Júnior sobre ataques relatados por Clodoaldo na corrida pela Aleac",
-      "url": "https://agazetadoacre.com/2026/12/noticias/politica/da-minha-parte-nao-teve-nada-diz-nicolau-junior-sobre-ataques-relatados-por-clodoaldo-na-corrida-pela-aleac/",
-      "ator_principal": "Nicolau Júnior",
-      "tema": "Disputa da Mesa Diretora da Aleac",
-      "tom": "NEUTRO_INFORMATIVO",
-      "nivel": "IMPORTANTE",
-      "resumo": "Segundo A Gazeta do Acre, o deputado Nicolau Júnior afirmou 'da minha parte, não teve nada' ao comentar queixas de supostos ataques relatados por Clodoaldo Rodrigues na disputa pela Aleac.",
-      "por_que_importa": "A eleição da Mesa Diretora da Aleac expõe divisões na base governista, exigindo monitoramento da intensidade dos atritos entre lideranças do mesmo campo.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-10T15:19:55-05:00",
-      "publicado_em": "2026-12-10T18:47:38+00:00",
-      "fonte": "A Gazeta do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "Mailza defende união entre deputados e diz que governo busca composição para eleição da Aleac",
-      "url": "https://agazetadoacre.com/2026/12/noticias/politica/mailza-defende-uniao-entre-deputados-e-diz-que-governo-busca-composicao-para-eleicao-da-aleac/",
-      "ator_principal": "Mailza Assis",
-      "tema": "Mesa Diretora da Aleac",
-      "tom": "NEUTRO_INFORMATIVO",
-      "nivel": "IMPORTANTE",
-      "resumo": "Conforme A Gazeta do Acre, Mailza Assis defendeu a união dos deputados estaduais e informou que o governo busca composição para evitar divisão na base na eleição da Aleac.",
-      "por_que_importa": "Sinaliza a postura do Executivo em conter desgastes entre aliados na disputa interna pelo comando da Assembleia Legislativa estadual.",
       "samir_direto": false,
       "pesquisa_eleitoral": false
     }
