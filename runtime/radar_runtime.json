@@ -1,18 +1,50 @@
 {
   "meta": {
-    "gerado_em": "2026-12-16T01:06:15-05:00",
+    "gerado_em": "2026-12-16T12:01:41-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
-    "ocorrencias_24h": 3,
-    "ocorrencias_7d": 135,
+    "ocorrencias_24h": 2,
+    "ocorrencias_7d": 137,
     "alertas_24h": 0,
-    "samir_direto_24h": 3,
+    "samir_direto_24h": 2,
     "pesquisas_24h": 0,
-    "total_base": 3240
+    "total_base": 3242
   },
   "itens": [
+    {
+      "coletado_em": "2026-12-16T10:16:16-05:00",
+      "publicado_em": "2026-12-13T19:54:23+00:00",
+      "fonte": "Portal Acre",
+      "tipo_fonte": "WP_SAMIR",
+      "titulo": "Vereador Samir Bestene participa de campeonato de jiu-jitsu e destaca incentivo ao esporte em Rio Branco",
+      "url": "https://portalacre.com.br/2026/12/vereador-samir-bestene-participa-de-campeonato-de-jiu-jitsu-e-destaca-incentivo-ao-esporte-em-rio-branco/",
+      "ator_principal": "Samir Bestene",
+      "tema": "Menção direta",
+      "tom": "INDETERMINADO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "Vereador Samir Bestene participa de campeonato de jiu-jitsu e destaca incentivo ao esporte em Rio Branco",
+      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
+      "samir_direto": true,
+      "pesquisa_eleitoral": false
+    },
+    {
+      "coletado_em": "2026-12-16T10:16:15-05:00",
+      "publicado_em": "2026-12-14T19:30:07+00:00",
+      "fonte": "Notícias da Hora",
+      "tipo_fonte": "WP_SAMIR",
+      "titulo": "“O esporte transforma vidas e o Acre precisa de um centro de artes marciais”, defende Samir Bestene durante campeonato de jiu-jitsu",
+      "url": "https://noticiasdahora.com.br/politica/o-esporte-transforma-vidas-e-o-acre-precisa-de-um-centro-de-artes-marciais-defende-samir-bestene-durante-campeonato-de-jiu-jitsu/",
+      "ator_principal": "Samir Bestene",
+      "tema": "Menção direta",
+      "tom": "INDETERMINADO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "“O esporte transforma vidas e o Acre precisa de um centro de artes marciais”, defende Samir Bestene durante campeonato de jiu-jitsu",
+      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
+      "samir_direto": true,
+      "pesquisa_eleitoral": false
+    },
     {
       "coletado_em": "2026-12-15T03:34:51-05:00",
       "publicado_em": "2026-12-14T17:30:00+00:00",
@@ -298,38 +330,6 @@
       "nivel": "INFORMATIVO",
       "resumo": "Diário do Acre noticia que Cleitinho Azevedo, de Minas Gerais, divulgou vídeo vestindo uma jaqueta do partido Missão durante preparação para corrida.",
       "por_que_importa": "Matéria de repercussão estritamente nacional e mineira, sem impacto político direto no Acre ou no monitoramento de Samir.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-13T18:41:51-05:00",
-      "publicado_em": "2026-12-13T19:30:31+00:00",
-      "fonte": "Diário do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "Após 39 dias, eleições de meio de mandato dos EUA terminam com vitória histórica dos democratas",
-      "url": "https://diariodoacre.com.br/apos-39-dias-eleicoes-de-meio-de-mandato-dos-eua-terminam-com-vitoria-historica-dos-democratas/?utm_source=rss&utm_medium=rss&utm_campaign=apos-39-dias-eleicoes-de-meio-de-mandato-dos-eua-terminam-com-vitoria-historica-dos-democratas",
-      "ator_principal": "Partido Democrata dos EUA",
-      "tema": "Internacional",
-      "tom": "NEUTRO_INFORMATIVO",
-      "nivel": "INFORMATIVO",
-      "resumo": "Reportagem aborda o encerramento das eleições legislativas de meio de mandato nos Estados Unidos, com vitória dos democratas na Câmara.",
-      "por_que_importa": "Trata de contexto internacional sem relação ou impacto direto na dinâmica política ou eleitoral do Acre.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-13T18:41:51-05:00",
-      "publicado_em": "2026-12-13T18:25:57+00:00",
-      "fonte": "Diário do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "Michelle rebate Flávio Bolsonaro após críticas sobre disputa pelo Senado: ‘Minha aliança é com meu marido’",
-      "url": "https://diariodoacre.com.br/michelle-rebate-flavio-bolsonaro-apos-criticas-sobre-disputa-pelo-senado-minha-alianca-e-com-meu-marido/?utm_source=rss&utm_medium=rss&utm_campaign=michelle-rebate-flavio-bolsonaro-apos-criticas-sobre-disputa-pelo-senado-minha-alianca-e-com-meu-marido",
-      "ator_principal": "Michelle Bolsonaro",
-      "tema": "Política Nacional",
-      "tom": "NEUTRO_INFORMATIVO",
-      "nivel": "INFORMATIVO",
-      "resumo": "Michelle Bolsonaro rebateu críticas de Flávio Bolsonaro sobre a eleição para o Senado, declarando lealdade a Jair Bolsonaro.",
-      "por_que_importa": "Disputa interna do PL em nível nacional; reflete tensões na base bolsonarista, mas sem reflexo direto imediato no cenário do Acre.",
       "samir_direto": false,
       "pesquisa_eleitoral": false
     }
