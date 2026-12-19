@@ -1,18 +1,34 @@
 {
   "meta": {
-    "gerado_em": "2026-12-19T12:50:19-05:00",
+    "gerado_em": "2026-12-19T15:35:29-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
-    "ocorrencias_24h": 37,
-    "ocorrencias_7d": 201,
-    "alertas_24h": 7,
-    "samir_direto_24h": 2,
+    "ocorrencias_24h": 26,
+    "ocorrencias_7d": 190,
+    "alertas_24h": 4,
+    "samir_direto_24h": 3,
     "pesquisas_24h": 0,
-    "total_base": 3373
+    "total_base": 3374
   },
   "itens": [
+    {
+      "coletado_em": "2026-12-19T14:09:44-05:00",
+      "publicado_em": "2026-12-19T17:28:10+00:00",
+      "fonte": "Notícias da Hora",
+      "tipo_fonte": "RSS_LOCAL",
+      "titulo": "Samir bestene prestigia torneio sub-15 e destaca esporte como instrumento de transformação social: “abre portas e constrói futuros”",
+      "url": "https://noticiasdahora.com.br/politica/samir-bestene-prestigia-torneio-sub-15-e-destaca-esporte-como-instrumento-de-transformacao-social-abre-portas-e-constroi-futuros/",
+      "ator_principal": "Samir Bestene",
+      "tema": "Menção direta",
+      "tom": "INDETERMINADO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "Samir bestene prestigia torneio sub-15 e destaca esporte como instrumento de transformação social: “abre portas e constrói futuros”",
+      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
+      "samir_direto": true,
+      "pesquisa_eleitoral": false
+    },
     {
       "coletado_em": "2026-12-18T18:51:13-05:00",
       "publicado_em": "2026-12-18T15:48:51+00:00",
@@ -314,22 +330,6 @@
       "nivel": "IMPORTANTE",
       "resumo": "TSE aprovou a federação PDT-PSB. No Acre, a união forçará partidos de campos opostos — um aliado e outro adversário de Mailza — a atuarem conjuntamente.",
       "por_que_importa": "Pode provocar rearranjo direto de forças nas composições da base governista e oposição para o cenário estadual de 2026.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-18T18:51:01-05:00",
-      "publicado_em": "2026-12-18T21:35:42+00:00",
-      "fonte": "A Gazeta do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "PRF reúne forças de segurança e promove manhã de atividades para crianças em tratamento contra o câncer no Acre",
-      "url": "https://agazetadoacre.com/2026/12/noticias/geral/prf-reune-forcas-de-seguranca-e-promove-manha-de-atividades-para-criancas-em-tratamento-contra-o-cancer-no-acre/",
-      "ator_principal": "Polícia Rodoviária Federal",
-      "tema": "Ação social / Segurança pública",
-      "tom": "FAVORAVEL",
-      "nivel": "INFORMATIVO",
-      "resumo": "A PRF realizou em Rio Branco atividades da campanha Policiais Contra o Câncer Infantil voltadas a crianças em tratamento contra a doença.",
-      "por_que_importa": "Pauta estritamente social e institucional de corporação policial, sem impacto no cenário político-eleitoral.",
       "samir_direto": false,
       "pesquisa_eleitoral": false
     }
