@@ -1,18 +1,34 @@
 {
   "meta": {
-    "gerado_em": "2026-12-22T20:50:11-05:00",
+    "gerado_em": "2026-12-23T02:54:59-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
-    "ocorrencias_24h": 24,
-    "ocorrencias_7d": 263,
+    "ocorrencias_24h": 25,
+    "ocorrencias_7d": 264,
     "alertas_24h": 12,
-    "samir_direto_24h": 2,
+    "samir_direto_24h": 3,
     "pesquisas_24h": 0,
-    "total_base": 3503
+    "total_base": 3504
   },
   "itens": [
+    {
+      "coletado_em": "2026-12-22T21:48:12-05:00",
+      "publicado_em": "2026-12-21T14:28:17+00:00",
+      "fonte": "Notícias da Hora",
+      "tipo_fonte": "WP_SAMIR",
+      "titulo": "Samir Bestene é homenageado pela Federação de Tênis de Mesa do Acre por incentivo ao esporte",
+      "url": "https://noticiasdahora.com.br/politica/samir-bestene-e-homenageado-pela-federacao-de-tenis-de-mesa-do-acre-por-incentivo-ao-esporte/",
+      "ator_principal": "Samir Bestene",
+      "tema": "Menção direta",
+      "tom": "INDETERMINADO",
+      "nivel": "ACOMPANHAR",
+      "resumo": "Samir Bestene é homenageado pela Federação de Tênis de Mesa do Acre por incentivo ao esporte",
+      "por_que_importa": "Menção direta a Samir detectada. A análise automática detalhada ficou pendente, mas o registro foi preservado.",
+      "samir_direto": true,
+      "pesquisa_eleitoral": false
+    },
     {
       "coletado_em": "2026-12-22T17:24:21-05:00",
       "publicado_em": "2026-12-22T21:39:57+00:00",
@@ -314,22 +330,6 @@
       "nivel": "ACOMPANHAR",
       "resumo": "Emerson Jarude (Novo) e Cesário Braga (PT) criticam publicamente a aprovação do reajuste de 50% do IPVA na Aleac, classificando a medida como 'goela abaixo' e 'contra o povo'.",
       "por_que_importa": "Mostra união de discursos entre oposição de direita e esquerda contra projeto impopular do Executivo, servindo de munição eleitoral para 2026.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2026-12-22T17:24:10-05:00",
-      "publicado_em": "2026-12-22T20:35:56+00:00",
-      "fonte": "A Gazeta do Acre",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "Aleac aprova aumento de 50% no IPVA do Acre por 14 votos a 8; veja como votou cada deputado",
-      "url": "https://agazetadoacre.com/2026/12/destaques/1o-destaque/aleac-aprova-aumento-de-50-no-ipva-do-acre-por-14-votos-a-8-veja-como-votou-cada-deputado/",
-      "ator_principal": "Aleac",
-      "tema": "LEGISLATIVO",
-      "tom": "NEUTRO_INFORMATIVO",
-      "nivel": "IMPORTANTE",
-      "resumo": "Aleac aprova em dois turnos o PLC nº 34/2026, reajustando o IPVA em 50% por 14 a 8, e matéria detalha os votos de cada deputado estadual.",
-      "por_que_importa": "A divulgação nominal do voto dos deputados serve como histórico direto de desgaste eleitoral nas bases distritais.",
       "samir_direto": false,
       "pesquisa_eleitoral": false
     }
