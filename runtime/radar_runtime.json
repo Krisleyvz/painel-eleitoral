@@ -1,12 +1,12 @@
 {
   "meta": {
-    "gerado_em": "2026-12-26T21:23:48-05:00",
+    "gerado_em": "2026-12-27T04:01:26-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
     "ocorrencias_24h": 0,
-    "ocorrencias_7d": 192,
+    "ocorrencias_7d": 171,
     "alertas_24h": 0,
     "samir_direto_24h": 0,
     "pesquisas_24h": 0,
