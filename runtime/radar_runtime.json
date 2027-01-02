@@ -1,18 +1,34 @@
 {
   "meta": {
-    "gerado_em": "2027-01-02T01:30:22-05:00",
+    "gerado_em": "2027-01-02T08:58:23-05:00",
     "fonte": "Google Sheets / Radar_Politico",
     "janela_principal_horas": 24
   },
   "metricas": {
-    "ocorrencias_24h": 47,
-    "ocorrencias_7d": 161,
-    "alertas_24h": 10,
+    "ocorrencias_24h": 24,
+    "ocorrencias_7d": 162,
+    "alertas_24h": 7,
     "samir_direto_24h": 0,
     "pesquisas_24h": 0,
-    "total_base": 3754
+    "total_base": 3755
   },
   "itens": [
+    {
+      "coletado_em": "2027-01-02T04:38:53-05:00",
+      "publicado_em": "2027-01-01T14:30:12+00:00",
+      "fonte": "Diário do Acre",
+      "tipo_fonte": "RSS_LOCAL",
+      "titulo": "Mailza celebra 2027 ao lado de Alysson e reforça compromisso com as famílias acreanas",
+      "url": "https://diariodoacre.com.br/mailza-celebra-2027-ao-lado-de-alysson-e-reforca-compromisso-com-as-familias-acreanas/?utm_source=rss&utm_medium=rss&utm_campaign=mailza-celebra-2027-ao-lado-de-alysson-e-reforca-compromisso-com-as-familias-acreanas",
+      "ator_principal": "Mailza Assis",
+      "tema": "Agenda institucional e alianças políticas",
+      "tom": "FAVORAVEL",
+      "nivel": "ACOMPANHAR",
+      "resumo": "Segundo o Diário do Acre, a governadora Mailza Assis participou das celebrações de Réveillon na Praça da Revolução em Rio Branco ao lado do prefeito Alysson Bestene, reforçando compromissos com a população.",
+      "por_que_importa": "Mostra a proximidade política e institucional entre a governadora e o grupo político da família Bestene, embora Samir Bestene não seja mencionado diretamente na publicação.",
+      "samir_direto": false,
+      "pesquisa_eleitoral": false
+    },
     {
       "coletado_em": "2027-01-01T17:09:33-05:00",
       "publicado_em": "2026-12-31T13:20:23+00:00",
@@ -314,22 +330,6 @@
       "nivel": "INFORMATIVO",
       "resumo": "O prefeito de Rio Branco, Alysson Bestene, anunciou a oferta de sessões extras e gratuitas do Circo Gloriarte na Praça da Revolução durante o primeiro fim de semana do ano.",
       "por_que_importa": "Informa sobre atos de lazer promovidos pela gestão municipal em Rio Branco, sem menção a Samir Bestene ou impacto direto na disputa política.",
-      "samir_direto": false,
-      "pesquisa_eleitoral": false
-    },
-    {
-      "coletado_em": "2027-01-01T17:09:29-05:00",
-      "publicado_em": "2027-01-01T21:31:54+00:00",
-      "fonte": "ContilNet Notícias",
-      "tipo_fonte": "RSS_LOCAL",
-      "titulo": "Circo Gloriarte terá apresentações extras e gratuitas neste fim de semana",
-      "url": "https://contilnetnoticias.com.br/voce-viu/circo-gloriarte-tera-apresentacoes-extras-e-gratuitas-neste-fim-de-semana/",
-      "ator_principal": "Alysson Bestene",
-      "tema": "Cultura e Lazer",
-      "tom": "FAVORAVEL",
-      "nivel": "INFORMATIVO",
-      "resumo": "Prefeitura de Rio Branco amplia datas do espetáculo Circo Gloriarte na capital, conforme comunicado do prefeito Alysson Bestene e da primeira-dama Roberta Lins.",
-      "por_que_importa": "Divulgação de eventos culturais do Executivo municipal, com viés institucional e sem relação com Samir Bestene.",
       "samir_direto": false,
       "pesquisa_eleitoral": false
     }
